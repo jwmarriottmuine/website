@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JW Marriott Mui Ne Bay Resort</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/spa.css" />
+   <link rel="stylesheet" href="assets/css/noibat.css" />
+   <link rel="stylesheet" href="assets/css/logo.css" />
+   <link rel="stylesheet" href="assets/css/popup-booking.css">
+  <link rel="stylesheet" href="assets/css/amthuc.css" />
+  <link rel="stylesheet" href="assets/css/mobile.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+  <!--Header-->
+<header class="header">
+  <div class="header-container">
+    <div class="logo">
+      <img src="assets/img/logo.png" alt="JW Marriott Logo">
+      <p class="logo-text">JW Marriott<br><span>Mui Ne Bay Resort</span></p>
+    </div>
+
+    <!-- Menu chính -->
+    <nav class="nav">
+      <a href="index.html">TRANG CHỦ</a>
+      <a href="phong.html">PHÒNG</a>
+      <a href="nhahang.html">NHÀ HÀNG</a>
+      <a href="sukien.html">SỰ KIỆN</a>
+      <div class="dropdown">
+        <a href="#" class="dropbtn">TRẢI NGHIỆM ▾</a>
+        <div class="dropdown-content">
+          <a href="hoatdong.html">HOẠT ĐỘNG</a>
+          <a href="spa.html"class="active">SPA</a>
+          <a href="gym.html">GYM</a>
+        </div>
+      </div>
+      <a href="lienhe.html">LIÊN HỆ</a>
+      <!-- Đặt phòng nằm luôn trong menu -->
+     <a href="#" class="btn-booknow" onclick="openPopupBooking(); return false;">ĐẶT PHÒNG NGAY</a>
+
+
+    </nav>
+
+    <!-- Marriott Bonvoy nằm sát góc phải -->
+   <a href="#" class="bonvoy-logo" aria-label="Marriott Bonvoy Home">
+  <span class="bonvoy-top">MARRIOTT</span>
+  <span class="bonvoy-bottom">BONVOY</span>
+</a>
+
+  </div>
+</header>
+
+
+<!-- HEADER MOBILE (đặt ngoài header chính) -->
+<div class="mobile-header">
+  <div class="logo">★ JW Marriott</div>
+  <div class="mobile-menu-btn" onclick="toggleMobileMenu()">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+</div>
+
+<div class="mobile-menu" id="mobileMenu">
+  <h3>Menu</h3>
+  <a href="index.html">Trang chủ</a>
+  <a href="gioithieu.html">Giới thiệu</a>
+  <a href="phong.html">Phòng</a>
+  <a href="tieccuoi.html">Tiệc cưới</a>
+  <a href="spa.html">Spa</a>
+  <a href="nhahang.html">Nhà hàng</a>
+  <a href="gym.html">Gym</a>
+  <a href="lienhe.html">Liên hệ</a>
+</div>
+
+
+<!-- SLIDER (Banner chính) -->
+<section class="slider">
+  <div class="slides">
+   <div class="slide active" style="background-image: url('assets/img/anhchinh1.jpg');">
+      </div>
+    </div>
+
+  <div class="slide" style="background-image: url('assets/img/anhchinh2.jpg');">
+    </div>
+    <div class="slide" style="background-image: url('assets/img/anhchinh3.jpg');">
+    </div>
+  </div>
+
+  <!-- Nút điều hướng -->
+  <div class="controls">
+    <span class="prev">&#10094;</span>
+    <span class="next">&#10095;</span>
+  </div>
+</section>
+
+
+
+<section class="spa-section">
+  <div class="spa-header">
+    <h1>Spa by JW</h1>
+    <p class="spa-desc">
+      Khám phá sự thanh thản tại <strong>Spa by JW</strong>, nơi có 9 phòng trị liệu đơn, 2 phòng dành cho cặp đôi và hồ bơi tràn đầy sức sống. 
+      Mỗi hành trình được lấy cảm hứng từ Mũi Né, bổ sung tinh hoa ven biển, mang lại sự cân bằng và thư thái tuyệt đối.
+    </p>
+  </div>
+
+  <div class="spa-content">
+    <div class="spa-info">
+      <h3>Sức khỏe có chủ đích</h3>
+      <p>
+        Tại Spa by JW, mọi trải nghiệm đều được thiết kế xoay quanh bốn lợi ích: 
+        <strong>Bình tĩnh</strong>, <strong>Tận hưởng</strong>, <strong>Tiếp thêm sinh lực</strong> và <strong>Tái tạo</strong>.
+        Các hoạt động chánh niệm hàng tuần như Yoga gia đình mở rộng hành trình thư giãn vượt ra ngoài spa, 
+        mang lại sự cân bằng và kết nối cho tất cả mọi người.
+      </p>
+
+      <div class="spa-hours">
+        <h4>Giờ mở cửa</h4>
+        <p>Hàng ngày: <strong>9:00 sáng – 9:00 tối</strong></p>
+        <p><em>(Cần đặt hẹn trước)</em></p>
+      </div>
+    </div>
+
+    <div class="spa-image">
+      <img src="assets/img/spa.jpg" alt="Spa by JW">
+    </div>
+  </div>
+
+  <div class="spa-services">
+    <h2>Dịch vụ, điều trị & tiện nghi</h2>
+    <div class="service-grid">
+      <div class="service-card">Tẩy tế bào chết toàn thân</div>
+      <div class="service-card">Chăm sóc da mặt</div>
+      <div class="service-card">Massage</div>
+      <div class="service-card">Ngâm chân</div>
+      <div class="service-card">Hướng dẫn nghệ thuật massage</div>
+      <div class="service-card">Phòng xông hơi</div>
+    </div>
+  </div>
+</section>
+
+
+
+
+ <!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Logo -->
+    <div class="footer-logo">
+      <span class="star">★</span>
+      <span class="hotel-name">JW Marriott Mui Ne Bay Resort</span>
+    </div>
+
+    <!-- Thông tin liên hệ -->
+    <div class="footer-info">
+      <h4>JW MARRIOTT MUI NE BAY RESORT</h4>
+      <p><i class="fa-solid fa-location-dot"></i>Ven biển Mũi Né, thành phố Phan Thiết, Tỉnh Bình Thuận </p>
+      <p><i class="fa-solid fa-phone"></i> Phone: 024 3678 6868</p>
+      <p><i class="fa-solid fa-envelope"></i> Email: reservation@jwrmuinebayesort.vn</p>
+    </div>
+
+    <!-- Kênh thông tin -->
+    <div class="footer-social">
+      <h4>CÁC KÊNH THÔNG TIN CHÍNH THỨC</h4>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/hai26062003" target="_blank">
+      <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-solid fa-phone"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- ===== FORM ĐẶT PHÒNG NỔI ===== -->
+<div id="popupOverlay" class="popup-overlay"></div>
+
+<div id="popupBooking" class="popup-booking">
+  <div class="popup-box">
+    <span class="popup-close" onclick="closePopupBooking()">&times;</span>
+    <h2>Đặt phòng ngay</h2>
+
+    <form id="popupBookingForm" onsubmit="handleBookingSubmit(event)">
+
+      <!-- Ô thông báo thành công -->
+      <div id="bookingSuccess" class="booking-success hidden">
+        🎉 Đặt phòng thành công! Chúng tôi sẽ liên hệ với bạn sớm nhất.
+      </div>
+
+      <label>Họ và tên:</label>
+      <input type="text" id="popupName" placeholder="Nhập họ và tên" required>
+
+      <label>Email:</label>
+      <input type="email" id="popupEmail" placeholder="Nhập email" required>
+
+      <label>Số điện thoại:</label>
+      <input type="tel" id="popupPhone" placeholder="Nhập số điện thoại" required>
+
+      <label>Chọn phòng:</label>
+      <select id="popupRoom">
+        <option>Deluxe Standard</option>
+        <option>Deluxe Ocean</option>
+        <option>Premier Suites</option>
+        <option>Executive Suites</option>
+        <option>Presidential Suite 1 phòng ngủ</option>
+        <option>Biệt thự 3 phòng ngủ</option>
+        <option>Biệt thự sân vườn 4 ngủ</option>
+        <option>Biệt thự 4 phòng ngủ</option>
+      </select>
+
+      <div class="popup-date-group">
+        <div>
+          <label>Ngày nhận phòng:</label>
+          <input type="date" id="popupCheckin" required>
+        </div>
+        <div>
+          <label>Ngày trả phòng:</label>
+          <input type="date" id="popupCheckout" required>
+        </div>
+      </div>
+
+      <label>Số người:</label>
+      <input type="number" id="popupGuests" min="1" max="10" value="2">
+
+      <button type="submit" class="popup-btn-submit">Xác nhận đặt phòng</button>
+    </form>
+  </div>
+</div>
+
+
+<script>
+  const popup = document.getElementById("image-popup");
+  const popupImg = document.getElementById("popup-img");
+  const introImg = document.getElementById("intro-img");
+  const closeBtn = document.querySelector(".close");
+
+  introImg.addEventListener("click", () => {
+    popup.style.display = "flex";
+    popupImg.src = introImg.src;
+  });
+
+  closeBtn.addEventListener("click", () => {
+    popup.style.display = "none";
+  });
+
+  popup.addEventListener("click", (e) => {
+    if (e.target === popup) popup.style.display = "none";
+  });
+</script>
+<script>
+const track = document.getElementById("roomTrack");
+const items = document.querySelectorAll(".room-item");
+items.forEach((item) => {
+  const clone = item.cloneNode(true);
+  track.appendChild(clone);
+});
+
+</script>
+
+<script>
+function moveSlide(button, direction) {
+  const slider = button.closest('.room-sliderx');
+  const slides = slider.querySelector('.slidesx');
+  const total = slides.children.length;
+  let current = parseInt(slider.getAttribute('data-index') || 0);
+  current = (current + direction + total) % total;
+  slider.setAttribute('data-index', current);
+  slides.style.transform = `translateX(-${current * 100}%)`;
+}
+
+// Tự động trượt mỗi 5 giây
+setInterval(() => {
+  document.querySelectorAll('.room-sliderx').forEach(slider => {
+    const slides = slider.querySelector('.slidesx');
+    const total = slides.children.length;
+    let current = parseInt(slider.getAttribute('data-index') || 0);
+    current = (current + 1) % total;
+    slider.setAttribute('data-index', current);
+    slides.style.transform = `translateX(-${current * 100}%)`;
+  });
+}, 5000);
+</script>
+<script>
+document.querySelectorAll('.toggle-desc').forEach(button => {
+  button.addEventListener('click', () => {
+    const wrapper = button.closest('.extra-content');
+    wrapper.classList.toggle('expanded');
+    button.textContent = wrapper.classList.contains('expanded')
+      ? 'Thu gọn ⯅'
+      : 'Xem thêm ⯆';
+  });
+});
+</script>
+
+ <script src="assets/js/main.js"></script>
+ <!-- ... phần cuối cùng của trang ... -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const hash = window.location.hash;
+  if (hash) {
+    const target = document.querySelector(hash);
+    if (target) {
+      // chờ 1 chút để trang load xong layout rồi mới cuộn
+      setTimeout(() => {
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 400);
+    } else {
+      console.log("Không tìm thấy phần tử:", hash);
+    }
+  }
+});
+</script>
+<script>
+window.addEventListener("scroll", function() {
+  const header = document.querySelector(".header");
+  if (window.scrollY > 60) {
+    header.classList.add("sticky");
+  } else {
+    header.classList.remove("sticky");
+  }
+  });
+</script>
+<script src="assets/js/popup-booking.js"></script>
+</body>
+</html>
